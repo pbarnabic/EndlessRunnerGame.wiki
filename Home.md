@@ -5,7 +5,7 @@ The object of the game is to fly through a space cluttered with various obstacle
 The game consists of the following components:
 
 * A ship
-* Obstacles of various dimensions.
-* A scoring system (1 second = 5 points)
+* Obstacles of various starting points.
+* A scoring system (1 second = 60 points)
 
 ![](https://img-cf.y8.com/cloud/y8-thumbs/78490/big.gif)
